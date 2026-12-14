@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta http-equiv="Content-Language" content="es">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me gusta | Ian Zambrano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="zonas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="progreso" aria-hidden="true"></div>
+
+    <header class="barra">
+        <div class="contenedor barra-int">
+            <a class="marca" href="index.html"><span class="marca-punto"></span>Ian<b>Zambrano</b></a>
+            <input type="checkbox" id="menu-toggle" class="sr menu-toggle">
+            <label for="menu-toggle" class="hamburguesa" aria-label="Abrir menú"><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Portada</a>
+                <a href="perfil.html">Sobre mí</a>
+                <a href="hago.html">Taller</a>
+                <a href="megusta.html" class="activo">Gustos</a>
+                <a href="galeria.html">Álbum</a>
+                <a href="contacto.html">Escríbeme</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="cabecera">
+            <span class="etiqueta entrar">Mis gustos</span>
+            <h1 class="titulo-xl entrar" style="--d:1">Cosas que me <span class="degradado">hacen feliz</span></h1>
+            <p class="lead entrar" style="--d:2">Un pequeño mundo de cosas que disfruto. ¡Bienvenido!</p>
+
+            <!-- Ruleta: gira sola y se detiene con un checkbox (sin JS) -->
+            <div class="ruleta entrar" style="--d:3">
+                <input type="checkbox" id="parar" class="sr">
+                <label for="parar" class="btn btn-primario">
+                    <span class="txt-parar">🎰 ¡Frenar la ruleta!</span>
+                    <span class="txt-girar">🌀 Volver a girar</span>
+                </label>
+                <div class="ruleta-ventana vidrio">
+                    <div class="ruleta-pista">
+                        <span>🏐 ¡El voleibol es uno de mis deportes favoritos!</span>
+                        <span>🐱 ¡Me encantan los gatitos!</span>
+                        <span>💻 ¡Disfruto mucho programar!</span>
+                        <span>🧊 ¡Me gusta el diseño 3D!</span>
+                    </div>
+                </div>
+                <p class="ruleta-ayuda">La ruleta se detiene justo donde la paras: ¡prueba tu suerte!</p>
+            </div>
+        </section>
+
+        <!-- Los contadores de gustos y favoritos se calculan con CSS counters -->
+        <section class="gustos">
+            <div class="gustos-grid">
+                <article class="gusto vidrio revelar" style="--c:#6b8e23">
+                    <input type="checkbox" id="fav1" class="sr fav">
+                    <label for="fav1" class="corazon" title="Marcar como favorito">★</label>
+                    <span class="gusto-icono">🏐</span>
+                    <h3>El voleibol</h3>
+                    <p>Un deporte de equipo lleno de energía y diversión.</p>
+                    <input type="checkbox" id="g1" class="sr toggle">
+                    <label for="g1" class="btn-mini"><span class="txt-mas">Desplegar ▾</span><span class="txt-menos">Plegar ▴</span></label>
+                    <div class="expandible"><div><p class="extra">Me gusta el voleibol porque hago ejercicio, corro y necesito coordinarme con mis compañeros de equipo.</p></div></div>
+                </article>
+
+                <article class="gusto vidrio revelar" style="--c:#c8b560">
+                    <input type="checkbox" id="fav2" class="sr fav">
+                    <label for="fav2" class="corazon" title="Marcar como favorito">★</label>
+                    <span class="gusto-icono">🐱</span>
+                    <h3>Los animales</h3>
+                    <p>Me encanta conocer diferentes especies.</p>
+                    <input type="checkbox" id="g2" class="sr toggle">
+                    <label for="g2" class="btn-mini"><span class="txt-mas">Desplegar ▾</span><span class="txt-menos">Plegar ▴</span></label>
+                    <div class="expandible"><div><p class="extra">Me gustan los animales porque son seres interesantes y especiales.</p></div></div>
+                </article>
+
+                <article class="gusto vidrio revelar" style="--c:#3fa66a">
+                    <input type="checkbox" id="fav3" class="sr fav">
+                    <label for="fav3" class="corazon" title="Marcar como favorito">★</label>
+                    <span class="gusto-icono">💻</span>
+                    <h3>Programar</h3>
+                    <p>Crear, imaginar y desarrollar ideas.</p>
+                    <input type="checkbox" id="g3" class="sr toggle">
+                    <label for="g3" class="btn-mini"><span class="txt-mas">Desplegar ▾</span><span class="txt-menos">Plegar ▴</span></label>
+                    <div class="expandible"><div><p class="extra">Me gusta programar porque puedo crear páginas web y aplicaciones.</p></div></div>
+                </article>
+
+                <article class="gusto vidrio revelar" style="--c:#7fa3a8">
+                    <input type="checkbox" id="fav6" class="sr fav">
+                    <label for="fav6" class="corazon" title="Marcar como favorito">★</label>
+                    <span class="gusto-icono">🧊</span>
+                    <h3>Diseñador 3D</h3>
+                    <p>Dar forma a ideas en tres dimensiones.</p>
+                    <input type="checkbox" id="g6" class="sr toggle">
+                    <label for="g6" class="btn-mini"><span class="txt-mas">Desplegar ▾</span><span class="txt-menos">Plegar ▴</span></label>
+                    <div class="expandible"><div><p class="extra">Me gusta el diseño 3D porque puedo modelar objetos, personajes y escenarios para mis proyectos.</p></div></div>
+                </article>
+            </div>
+
+            <div class="resumen vidrio">
+                <span>❤️ Favoritos: <b class="n-favs"></b> de <b class="n-total"></b> gustos</span>
+                <small>Toca el ♥ de cada tarjeta</small>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <a href="contacto.html" class="pie-cta">¡Hablemos! <span class="flecha">↗</span></a>
+            <div class="pie-int">
+                <p>© 2026 Ian Zambrano · Hecho solo con HTML y CSS</p>
+                <nav>
+                    <a href="index.html">Portada</a>
+                    <a href="hago.html">Taller</a>
+                    <a href="galeria.html">Álbum</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

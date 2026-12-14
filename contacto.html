@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta http-equiv="Content-Language" content="es">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Ian Zambrano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="zonas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="progreso" aria-hidden="true"></div>
+
+    <header class="barra">
+        <div class="contenedor barra-int">
+            <a class="marca" href="index.html"><span class="marca-punto"></span>Ian<b>Zambrano</b></a>
+            <input type="checkbox" id="menu-toggle" class="sr menu-toggle">
+            <label for="menu-toggle" class="hamburguesa" aria-label="Abrir menú"><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Portada</a>
+                <a href="perfil.html">Sobre mí</a>
+                <a href="hago.html">Taller</a>
+                <a href="megusta.html">Gustos</a>
+                <a href="galeria.html">Álbum</a>
+                <a href="contacto.html" class="activo">Escríbeme</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="cabecera">
+            <span class="etiqueta entrar">Contacto</span>
+            <h1 class="titulo-xl entrar" style="--d:1">Hablemos de <span class="degradado">tu idea</span></h1>
+            <p class="lead entrar" style="--d:2">¿Un proyecto, una duda o solo un saludo? Me encantará leerte.</p>
+        </section>
+
+        <div class="contacto-grid">
+            <div class="contacto-info">
+                <!-- Tarjetas flotantes: asoman por los bordes y se abren al pasar el cursor -->
+                <div class="info-item vidrio lado-der" style="--c:#3fa66a">
+                    <span class="ico">📍</span>
+                    <div><small>Ubicación</small><strong>Cayambe, Ecuador</strong></div>
+                </div>
+                <a href="mailto:mauricioianzvero@gmail.com" class="info-item vidrio lado-izq" style="--c:#8ea03c">
+                    <span class="ico">✉️</span>
+                    <div><small>Correo</small><strong>mauricioianzvero@gmail.com</strong></div>
+                </a>
+                <div class="info-item vidrio lado-der" style="--c:#7fa3a8">
+                    <span class="ico">🎓</span>
+                    <div><small>Ocupación</small><strong>Estudiante de Programación de Software y Diseñador 3D</strong></div>
+                </div>
+                <a href="https://www.youtube.com/watch?v=cHHLHGNpCSA&amp;list=RDcHHLHGNpCSA&amp;start_radio=1" target="_blank" rel="noopener" class="info-item vidrio lado-izq" style="--c:#c8b560">
+                    <span class="ico">🎵</span>
+                    <div><strong>Escucha mi canción favorita ↗</strong></div>
+                </a>
+            </div>
+
+            <form id="formulario" class="formulario vidrio entrar" style="--d:4"
+                  action="mailto:mauricioianzvero@gmail.com" method="post" enctype="text/plain">
+                <h2>Envíame un mensaje</h2>
+                <p>Los campos se validan mientras escribes.</p>
+
+                <div class="campo">
+                    <input type="text" id="nombre" name="nombre" placeholder=" " required minlength="2" autocomplete="name">
+                    <label for="nombre">Tu nombre</label>
+                    <span class="error">Escribe al menos 2 letras.</span>
+                </div>
+                <div class="campo">
+                    <input type="email" id="correo" name="correo" placeholder=" " required autocomplete="email">
+                    <label for="correo">Tu correo</label>
+                    <span class="error">Escribe un correo válido, por ejemplo: nombre@correo.com</span>
+                </div>
+
+                <fieldset class="motivos">
+                    <legend>Motivo</legend>
+                    <div class="motivos-opciones">
+                        <input type="radio" name="motivo" id="m1" value="Proyecto" class="sr" checked><label for="m1">🚀 Proyecto</label>
+                        <input type="radio" name="motivo" id="m2" value="Duda" class="sr"><label for="m2">❓ Duda</label>
+                        <input type="radio" name="motivo" id="m3" value="Saludo" class="sr"><label for="m3">👋 Saludo</label>
+                    </div>
+                </fieldset>
+
+                <div class="campo">
+                    <textarea id="mensaje" name="mensaje" placeholder=" " required minlength="10"></textarea>
+                    <label for="mensaje">Tu mensaje</label>
+                    <span class="error">Cuéntame un poco más (mínimo 10 caracteres).</span>
+                </div>
+
+                <button type="submit" class="btn btn-primario btn-enviar">Lanzar mensaje <span class="flecha">🚀</span></button>
+                <p class="nota">Se abrirá tu aplicación de correo para enviarlo.</p>
+            </form>
+        </div>
+
+        <section class="seccion">
+            <div class="seccion-cab revelar" style="justify-content:center;text-align:center">
+                <div>
+                    <span class="etiqueta">Preguntas frecuentes</span>
+                    <h2 class="titulo-l" style="margin-top:14px">Antes de escribir</h2>
+                </div>
+            </div>
+            <div class="faq revelar">
+                <details name="faq">
+                    <summary>¿Qué tipo de proyectos haces?</summary>
+                    <p>Páginas web con HTML y CSS, programas en C++ y aplicaciones sencillas con App Inventor.</p>
+                </details>
+                <details name="faq">
+                    <summary>¿Dónde estudias?</summary>
+                    <p>Estudio Programación de Software en Cayambe, Ecuador.</p>
+                </details>
+                <details name="faq">
+                    <summary>¿Esta página usa JavaScript?</summary>
+                    <p>No. Todo lo que ves —menús, pestañas, filtros, ruleta, visor de fotos, el fondo que reacciona al mouse y estas preguntas— funciona solo con HTML y CSS.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <a href="#formulario" class="pie-cta">¡Hablemos! <span class="flecha">↑</span></a>
+            <div class="pie-int">
+                <p>© 2026 Ian Zambrano · Hecho solo con HTML y CSS</p>
+                <nav>
+                    <a href="index.html">Portada</a>
+                    <a href="perfil.html">Sobre mí</a>
+                    <a href="galeria.html">Álbum</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

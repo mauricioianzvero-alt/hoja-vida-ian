@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta http-equiv="Content-Language" content="es">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería | Ian Zambrano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="zonas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="progreso" aria-hidden="true"></div>
+
+    <header class="barra">
+        <div class="contenedor barra-int">
+            <a class="marca" href="index.html"><span class="marca-punto"></span>Ian<b>Zambrano</b></a>
+            <input type="checkbox" id="menu-toggle" class="sr menu-toggle">
+            <label for="menu-toggle" class="hamburguesa" aria-label="Abrir menú"><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Portada</a>
+                <a href="perfil.html">Sobre mí</a>
+                <a href="hago.html">Taller</a>
+                <a href="megusta.html">Gustos</a>
+                <a href="galeria.html" class="activo">Álbum</a>
+                <a href="contacto.html">Escríbeme</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="cabecera">
+            <span class="etiqueta entrar">📸 Galería</span>
+            <h1 class="titulo-xl entrar" style="--d:1">Recuerdos en <span class="degradado">alta definición</span></h1>
+            <p class="lead entrar" style="--d:2">Elige una categoría o toca una imagen para ampliarla. Cierra con ✕, la tecla Esc o tocando fuera.</p>
+        </section>
+
+        <!-- Filtros con radios -->
+        <section class="galeria-zona">
+            <input type="radio" name="filtro" id="f-todos" class="sr" checked>
+            <input type="radio" name="filtro" id="f-proyectos" class="sr">
+            <input type="radio" name="filtro" id="f-otros" class="sr">
+
+            <div class="filtros entrar" style="--d:3">
+                <label for="f-todos">Ver todo</label>
+                <label for="f-proyectos">Trabajos</label>
+                <label for="f-otros">Otros</label>
+            </div>
+
+            <div class="galeria">
+                <!-- Imagen 1 -->
+                <button class="foto proyectos alta" popovertarget="v1" style="--i:1">
+                    <img src="imagen7.png.png.png" alt="Base de operaciones - Portada" loading="lazy">
+                    <span class="lupa" aria-hidden="true">⤢</span>
+                    <span class="foto-info"><small>Proyectos</small><strong>Base de operaciones</strong></span>
+                </button>
+
+                <!-- Imagen 2 -->
+                <button class="foto proyectos" popovertarget="v2" style="--i:2">
+                    <img src="imagen8.png.png.png" alt="Mapa Nevado - Roblox Studio" loading="lazy">
+                    <span class="lupa" aria-hidden="true">⤢</span>
+                    <span class="foto-info"><small>Proyectos</small><strong>Mapa Nevado - Roblox Studio</strong></span>
+                </button>
+
+                <!-- Imagen 3 -->
+                <button class="foto proyectos alta" popovertarget="v3" style="--i:3">
+                    <img src="imagen9.jpg.jpg.jpg" alt="Godot - Rotor & Steel" loading="lazy">
+                    <span class="lupa" aria-hidden="true">⤢</span>
+                    <span class="foto-info"><small>Proyectos</small><strong>Godot - Rotor & Steel</strong></span>
+                </button>
+
+                <!-- Otros 1 -->
+                <button class="foto otros alta" popovertarget="v4" style="--i:4">
+                    <img src="imagen6.jpeg" alt="Sistema de notas" loading="lazy">
+                    <span class="lupa" aria-hidden="true">⤢</span>
+                    <span class="foto-info"><small>Otros</small><strong>Sistema de notas - UI</strong></span>
+                </button>
+
+                <!-- Otros 2 -->
+                <button class="foto otros" popovertarget="v5" style="--i:5">
+                    <img src="imagen4.jpeg" alt="Error de VS Code con Java" loading="lazy">
+                    <span class="lupa" aria-hidden="true">⤢</span>
+                    <span class="foto-info"><small>Otros</small><strong>Error de VS Code Java</strong></span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Visores -->
+    <div id="v1" popover class="visor">
+        <figure><img src="imagen7.png.png.png" alt="Base de operaciones - Portada"><figcaption>Base de operaciones - Portada<small>Proyectos</small></figcaption></figure>
+        <button class="cerrar" popovertarget="v1" popovertargetaction="hide" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="v2" popover class="visor">
+        <figure><img src="imagen8.png.png.png" alt="Mapa Nevado - Roblox Studio"><figcaption>Mapa Nevado - Roblox Studio<small>Proyectos</small></figcaption></figure>
+        <button class="cerrar" popovertarget="v2" popovertargetaction="hide" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="v3" popover class="visor">
+        <figure><img src="imagen9.jpg.jpg.jpg" alt="Godot - Rotor & Steel"><figcaption>Godot - Rotor & Steel<small>Proyectos</small></figcaption></figure>
+        <button class="cerrar" popovertarget="v3" popovertargetaction="hide" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="v4" popover class="visor">
+        <figure><img src="imagen6.jpeg" alt="Sistema de notas"><figcaption>Sistema de notas - UI<small>Otros</small></figcaption></figure>
+        <button class="cerrar" popovertarget="v4" popovertargetaction="hide" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="v5" popover class="visor">
+        <figure><img src="imagen4.jpeg" alt="Error de VS Code con Java"><figcaption>Error de VS Code Java<small>Otros</small></figcaption></figure>
+        <button class="cerrar" popovertarget="v5" popovertargetaction="hide" aria-label="Cerrar">✕</button>
+    </div>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <a href="contacto.html" class="pie-cta">¡Hablemos! <span class="flecha">↗</span></a>
+            <div class="pie-int">
+                <p>⭐ Galería personal de Ian Zambrano · © 2026</p>
+                <nav>
+                    <a href="index.html">Portada</a>
+                    <a href="perfil.html">Sobre mí</a>
+                    <a href="megusta.html">Gustos</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

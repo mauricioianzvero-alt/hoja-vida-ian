@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta http-equiv="Content-Language" content="es">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil | Ian Zambrano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="zonas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="progreso" aria-hidden="true"></div>
+
+    <header class="barra">
+        <div class="contenedor barra-int">
+            <a class="marca" href="index.html"><span class="marca-punto"></span>Ian<b>Zambrano</b></a>
+            <input type="checkbox" id="menu-toggle" class="sr menu-toggle">
+            <label for="menu-toggle" class="hamburguesa" aria-label="Abrir menú"><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Portada</a>
+                <a href="perfil.html" class="activo">Sobre mí</a>
+                <a href="hago.html">Taller</a>
+                <a href="megusta.html">Gustos</a>
+                <a href="galeria.html">Álbum</a>
+                <a href="contacto.html">Escríbeme</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="cabecera">
+            <span class="etiqueta entrar">Mi perfil</span>
+            <h1 class="titulo-xl entrar" style="--d:1">Un poco <span class="degradado">sobre mí</span></h1>
+            <p class="lead entrar" style="--d:2">Mis datos, mis habilidades y hacia dónde quiero llegar.</p>
+        </section>
+
+        <div class="perfil-grid">
+            <aside class="perfil-tarjeta vidrio entrar" style="--d:3">
+                <div class="avatar">
+                    <img src="perfil-soldado.jpg" alt="Foto de perfil de Ian Zambrano: soldado con casco y rifle">
+                </div>
+                <span class="estado">Aprendiendo cada día</span>
+                <h2>¡Hola, soy Ian Zambrano!</h2>
+                <p class="rol">Estudiante de Programación de Software</p>
+                <div class="chips">
+                    <span class="chip">📍 Cayambe</span>
+                    <span class="chip">🇪🇨 Ecuador</span>
+                </div>
+                <a href="contacto.html" class="btn btn-primario">Hablemos <span class="flecha">✦</span></a>
+            </aside>
+
+            <div>
+                <section class="bloque vidrio revelar">
+                    <h2>👋 Bienvenido</h2>
+                    <p>Bienvenido a mi perfil personal. Aquí podrás conocer más sobre mí,
+                    mis habilidades, intereses y objetivos.</p>
+                </section>
+
+                <section class="bloque vidrio revelar">
+                    <h2>📌 Información personal</h2>
+                    <dl class="datos">
+                        <div class="dato"><dt>Nombre</dt><dd>Ian Zambrano</dd></div>
+                        <div class="dato"><dt>Ocupación</dt><dd>Estudiante y Diseñador 3D</dd></div>
+                        <div class="dato"><dt>Especialidad</dt><dd>Programación de Software</dd></div>
+                        <div class="dato"><dt>Ciudad</dt><dd>Cayambe, Ecuador</dd></div>
+                        <div class="dato" style="grid-column:1/-1"><dt>Intereses</dt><dd>Tecnología y programación</dd></div>
+                    </dl>
+                </section>
+
+                <section class="bloque vidrio revelar">
+                    <h2>💻 Mis habilidades</h2>
+                    <div class="habilidades">
+                        <div class="habilidad"><span>🧱</span><strong>HTML y CSS</strong></div>
+                        <div class="habilidad"><span>⚡</span><strong>JavaScript</strong></div>
+                        <div class="habilidad"><span>🛠️</span><strong>Visual Studio Code</strong></div>
+                        <div class="habilidad"><span>🎨</span><strong>Diseño web</strong></div>
+                    </div>
+                </section>
+
+                <section class="bloque vidrio revelar">
+                    <h2>🚀 Más sobre mí</h2>
+                    <p>Mis metas y la frase que me acompaña.</p>
+
+                    <input type="checkbox" id="ver-mas" class="sr toggle">
+                    <label for="ver-mas" class="btn-mini">
+                        <span class="txt-mas">Desplegar ▾</span><span class="txt-menos">Plegar ▴</span>
+                    </label>
+
+                    <div class="expandible">
+                        <div>
+                            <ul class="objetivos">
+                                <li>🎯 Aprender nuevos lenguajes de programación.</li>
+                                <li>📱 Crear aplicaciones y páginas web.</li>
+                                <li>📈 Mejorar mis conocimientos tecnológicos.</li>
+                            </ul>
+                            <blockquote class="cita">El éxito es la suma de pequeños esfuerzos.</blockquote>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <a href="contacto.html" class="pie-cta">¡Hablemos! <span class="flecha">↗</span></a>
+            <div class="pie-int">
+                <p>© 2026 Ian Zambrano · Hecho solo con HTML y CSS</p>
+                <nav>
+                    <a href="index.html">Portada</a>
+                    <a href="hago.html">Taller</a>
+                    <a href="galeria.html">Álbum</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
